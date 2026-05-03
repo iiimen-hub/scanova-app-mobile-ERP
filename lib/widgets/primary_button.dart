@@ -11,6 +11,8 @@ class PrimaryButton extends StatelessWidget {
     required this.onTap,
   });
 
+  Color? get kCrimson => null;
+
   @override
   Widget build(BuildContext context) {
     return SizedBox(
