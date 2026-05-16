@@ -3,7 +3,6 @@ import 'package:firebase_auth/firebase_auth.dart';
 class AuthService {
   final FirebaseAuth _auth = FirebaseAuth.instance;
 
-  // Inscription avec Email et Mot de passe
   Future<User?> registerWithEmail(String email, String password) async {
     try {
       UserCredential result = await _auth.createUserWithEmailAndPassword(
@@ -15,7 +14,6 @@ class AuthService {
     }
   }
 
-  // Connexion avec Email et Mot de passe
   Future<User?> signInWithEmail(String email, String password) async {
     try {
       UserCredential result = await _auth.signInWithEmailAndPassword(
@@ -27,7 +25,6 @@ class AuthService {
     }
   }
 
-  // Déconnexion
   Future<void> signOut() async {
     await _auth.signOut();
   }

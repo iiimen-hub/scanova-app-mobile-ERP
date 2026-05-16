@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "34104978788",
+    "project_id": "scanova-ef9f2",
+    "storage_bucket": "scanova-ef9f2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:34104978788:android:87bf6fde501cfe2c31de71",
+        "android_client_info": {
+          "package_name": "com.example.scanova"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0z2srHtXT11aCjvmKHahM3cW91F8B62o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
