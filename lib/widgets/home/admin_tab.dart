@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../main.dart';
 import '../../theme/wave_header.dart';
+import '../translated_text.dart';
 
 class AdminTab extends StatelessWidget {
   const AdminTab({super.key});
@@ -14,7 +15,7 @@ class AdminTab extends StatelessWidget {
           child: SafeArea(
             child: Padding(
               padding: EdgeInsets.all(24.0),
-              child: Text('Gestion Utilisateurs', style: TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.bold)),
+              child: TranslatedText('Gestion Utilisateurs', style: TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.bold)),
             ),
           ),
         ),
@@ -22,12 +23,12 @@ class AdminTab extends StatelessWidget {
           child: ListView(
             padding: const EdgeInsets.all(16),
             children: [
-              const Text('UTILISATEURS ACTIFS', style: TextStyle(color: kTextGrey, fontSize: 12, fontWeight: FontWeight.bold)),
+              const TranslatedText('UTILISATEURS ACTIFS', style: TextStyle(color: kTextGrey, fontSize: 12, fontWeight: FontWeight.bold)),
               const SizedBox(height: 16),
               _buildUserItem('Emna Abbes', 'Admin', 'EA', kCrimson, true),
               _buildUserItem('Imen Fatnassi', 'Admin', 'IF', kCrimson, true),
               const SizedBox(height: 32),
-              const Text('PERMISSIONS & RÔLES', style: TextStyle(color: kTextGrey, fontSize: 12, fontWeight: FontWeight.bold)),
+              const TranslatedText('PERMISSIONS & RÔLES', style: TextStyle(color: kTextGrey, fontSize: 12, fontWeight: FontWeight.bold)),
               const SizedBox(height: 16),
               Row(
                 children: [
@@ -65,7 +66,7 @@ class AdminTab extends StatelessWidget {
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
             decoration: BoxDecoration(color: isAdmin ? kCrimson : kBackgroundLight, borderRadius: BorderRadius.circular(20)),
-            child: Text(role, style: TextStyle(color: isAdmin ? Colors.white : kTextGrey, fontSize: 12, fontWeight: FontWeight.bold)),
+            child: TranslatedText(role, style: TextStyle(color: isAdmin ? Colors.white : kTextGrey, fontSize: 12, fontWeight: FontWeight.bold)),
           ),
         ],
       ),
@@ -84,9 +85,9 @@ class AdminTab extends StatelessWidget {
         children: [
           Icon(icon, color: color, size: 32),
           const SizedBox(height: 12),
-          Text(title, style: TextStyle(color: color, fontWeight: FontWeight.bold, fontSize: 16)),
+          TranslatedText(title, style: TextStyle(color: color, fontWeight: FontWeight.bold, fontSize: 16)),
           const SizedBox(height: 4),
-          Text(subtitle, style: const TextStyle(color: kTextGrey, fontSize: 12)),
+          TranslatedText(subtitle, style: const TextStyle(color: kTextGrey, fontSize: 12)),
         ],
       ),
     );

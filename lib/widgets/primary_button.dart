@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../main.dart';
+import 'translated_text.dart';
 
 class PrimaryButton extends StatelessWidget {
   final String label;
@@ -26,7 +27,7 @@ class PrimaryButton extends StatelessWidget {
             borderRadius: BorderRadius.circular(30),
           ),
         ),
-        child: Text(
+        child: TranslatedText(
           label,
           style: const TextStyle(
             fontSize: 16,

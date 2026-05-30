@@ -1,6 +1,8 @@
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 import 'package:scanova/widgets/splash_screen.dart';
+import 'package:scanova/theme/language_provider.dart';
 
 const kCrimson  = Color(0xFFB01254);
 const kTextDark = Color(0xFF1A1A1A);
@@ -13,7 +15,14 @@ const kWarning  = Color(0xFFFFC107);
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp();
-  runApp(const MyApp());
+  runApp(
+    MultiProvider(
+      providers: [
+        ChangeNotifierProvider(create: (_) => LanguageProvider()),
+      ],
+      child: const MyApp(),
+    ),
+  );
 }
 
 class MyApp extends StatelessWidget {

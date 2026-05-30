@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../../main.dart';
 import '../../theme/wave_header.dart';
 import '../auth/login_screen.dart';
+import '../translated_text.dart';
 
 class OnboardingScreen extends StatefulWidget {
   const OnboardingScreen({super.key});
@@ -66,7 +67,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                         ),
                       ),
                       const SizedBox(height: 48),
-                      Text(
+                      TranslatedText(
                         page['title'],
                         textAlign: TextAlign.center,
                         style: const TextStyle(
@@ -76,7 +77,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                         ),
                       ),
                       const SizedBox(height: 16),
-                      Text(
+                      TranslatedText(
                         page['description'],
                         textAlign: TextAlign.center,
                         style: const TextStyle(
@@ -134,7 +135,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                         borderRadius: BorderRadius.circular(30),
                       ),
                     ),
-                    child: Text(
+                    child: TranslatedText(
                       _currentPage == _pages.length - 1 ? 'Commencer' : 'Suivant',
                       style: const TextStyle(
                         fontSize: 16,
