@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 import 'package:scanova/widgets/home/home_screen.dart';
 import '../../main.dart';
 import '../../service/auth_service.dart';
+import '../../theme/language_provider.dart';
 import '../../theme/wave_header.dart';
 import '../primary_button.dart';
+import '../translated_text.dart';
 import 'auth_text_field.dart';
 import 'signup_screen.dart';
 
@@ -39,7 +42,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
     if (result == null) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text("Échec de la connexion. Vérifiez vos identifiants.")),
+        SnackBar(content: TranslatedText("Échec de la connexion. Vérifiez vos identifiants.")),
       );
     }else {
       Navigator.pushReplacement(
@@ -51,6 +54,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final languageProvider = Provider.of<LanguageProvider>(context);
     return Scaffold(
       backgroundColor: Colors.white,
       body: SingleChildScrollView(
@@ -66,7 +70,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const SizedBox(height: 28),
-                  const Text(
+                   const TranslatedText(
                     'Login',
                     style: TextStyle(
                       fontSize: 32,
@@ -77,16 +81,16 @@ class _LoginScreenState extends State<LoginScreen> {
                   const SizedBox(height: 6),
                   Container(width: 36, height: 3, color: kCrimson),
                   const SizedBox(height: 32),
-                  AuthTextField(
-                    label: 'Email',
-                    hint: 'enter your email',
+                   AuthTextField(
+                    label: languageProvider.translateSync('Email'),
+                    hint: languageProvider.translateSync('enter your email'),
                     controller: _emailController,
                     prefixIcon: Icons.mail_outline,
                   ),
                   const SizedBox(height: 20),
                   AuthTextField(
-                    label: 'Password',
-                    hint: 'enter your password',
+                    label: languageProvider.translateSync('Password'),
+                    hint: languageProvider.translateSync('enter your password'),
                     controller: _passwordController,
                     prefixIcon: Icons.lock_outline,
                     isPassword: true,
@@ -98,7 +102,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       onPressed: () {
                         // Forgot password stub
                       },
-                      child: const Text(
+                       child: TranslatedText(
                         'Forgot Password?',
                         style: TextStyle(
                           color: kCrimson,
@@ -111,15 +115,15 @@ class _LoginScreenState extends State<LoginScreen> {
                   const SizedBox(height: 24),
                   _isLoading
                       ? const Center(child: CircularProgressIndicator(color: kCrimson))
-                      : PrimaryButton(
-                          label: 'Login',
+                        : PrimaryButton(
+                          label: languageProvider.translateSync('Login'),
                           onTap: _login,
                         ),
                   const SizedBox(height: 32),
                   Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      const Text(
+                       const TranslatedText(
                         "Don't have an Account! ",
                         style: TextStyle(color: kTextGrey, fontSize: 13),
                       ),
@@ -132,7 +136,7 @@ class _LoginScreenState extends State<LoginScreen> {
                             ),
                           );
                         },
-                        child: const Text(
+                        child: const TranslatedText(
                           "Sign up",
                           style: TextStyle(
                             color: kCrimson,
