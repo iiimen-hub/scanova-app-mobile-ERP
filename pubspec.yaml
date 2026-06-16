@@ -16,6 +16,8 @@ dependencies:
   firebase_auth: ^4.15.0
 
   google_sign_in: ^6.2.1
+  local_auth: ^2.1.4
+  permission_handler: ^11.3.1
 
 
   cupertino_icons: ^1.0.2
@@ -23,6 +25,7 @@ dependencies:
   image_picker: ^1.0.7
   google_mlkit_text_recognition: ^0.13.0
   google_mlkit_barcode_scanning: ^0.12.1
+  google_mlkit_face_detection: ^0.11.0
   camera: ^0.10.5
   http: ^1.2.0
   cloud_firestore: ^4.15.8
