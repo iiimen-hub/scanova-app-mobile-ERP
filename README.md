@@ -1,16 +1,14 @@
-# scanova
+# SCANOVA ERP 
 
-A new Flutter project.
+SCANOVA is a modern, mobile-based ERP (Enterprise Resource Planning) solution developed using the **Flutter framework**. The application is designed to streamline business workflows through smart automation, data extraction, and secure access.
 
-## Getting Started
+### Key Features:
+* **OCR & Document Processing:** Automated text and data extraction from invoices and documents to minimize manual entry.
+* **Barcode & QR Scanning:** Fast and reliable scanning capabilities for product and inventory tracking.
+* **Biometric Authentication:** Enhanced security with fingerprint or facial recognition for user login.
+* **Firebase Integration:** Secure authentication, real-time database management, and cloud storage.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Tech Stack:
+* **Frontend:** Flutter & Dart
+* **Backend & Auth:** Firebase
+* **Special Features:** Machine Learning (ML Kit for OCR), Barcode Scanner API
